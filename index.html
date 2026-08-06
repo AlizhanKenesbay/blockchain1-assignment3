@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Minimal frontend for the CampusVoting smart contract" />
+    <title>Campus Voting dApp</title>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Campus Voting dApp</h1>
+
+      <div id="message" class="message" hidden></div>
+
+      <section>
+        <h2>Wallet</h2>
+        <button id="connectButton" type="button">Connect Wallet</button>
+        <button id="refreshButton" type="button">Refresh</button>
+
+        <p><strong>Account:</strong> <span id="accountValue">Not connected</span></p>
+        <p><strong>Network:</strong> <span id="networkValue">-</span></p>
+        <p><strong>Role:</strong> <span id="roleValue">-</span></p>
+      </section>
+
+      <section>
+        <h2>Voting information</h2>
+        <p><strong>Contract:</strong> <span id="contractAddress" class="mono">-</span></p>
+        <p><strong>Status:</strong> <span id="votingStatus">-</span></p>
+        <p><strong>Total votes:</strong> <span id="totalVotes">-</span></p>
+        <p><strong>Your status:</strong> <span id="voterStatus">Connect wallet to vote</span></p>
+      </section>
+
+      <section>
+        <h2>Candidates</h2>
+        <div id="candidatesList"></div>
+        <p id="emptyCandidates">No candidates.</p>
+        <button id="voteButton" type="button" disabled>Submit vote</button>
+      </section>
+
+      <section id="winnerSection" hidden>
+        <h2>Winner</h2>
+        <p id="winnerText"></p>
+      </section>
+
+      <section id="adminSection" hidden>
+        <h2>Administrator controls</h2>
+        <input id="candidateName" type="text" maxlength="80" placeholder="Candidate name" />
+        <button id="addCandidateButton" type="button">Add candidate</button>
+        <button id="startVotingButton" type="button">Start voting</button>
+        <button id="endVotingButton" type="button">End voting</button>
+      </section>
+
+      <section id="transactionSection" hidden>
+        <h2>Transaction</h2>
+        <p id="transactionStatus"></p>
+        <p id="transactionHashRow" hidden>
+          <strong>Hash:</strong> <span id="transactionHash" class="mono"></span>
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
