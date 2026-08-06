@@ -25,12 +25,6 @@ blockchain1assignment3/
 └── report.pdf
 ```
 
-## Requirements
-
-- Node.js 18 or newer.
-- MetaMask browser extension.
-- Two terminal windows for the local Hardhat option.
-
 ## Local run with Hardhat
 
 ### 1. Start the local blockchain
